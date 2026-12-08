@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MSIT 3404 DevOps Project</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #101d30;
+      color: #fff6e8;
+      font-family: system-ui, sans-serif;
+    }
+
+    main {
+      box-sizing: border-box;
+      width: min(46rem, calc(100% - 2rem));
+      padding: clamp(2rem, 7vw, 4rem);
+      background: #1b2b42;
+      border-top: 4px solid #f5a66d;
+      border-radius: 1rem;
+    }
+
+    h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(2rem, 6vw, 3.75rem);
+      line-height: 1.1;
+    }
+
+    p {
+      margin: 0;
+      max-width: 42ch;
+      color: #d5dfeb;
+      font-size: 1.125rem;
+      line-height: 1.6;
+    }
+    .deployment {
+      margin-top: 2rem;
+    }
+
+    .deployment h2 {
+      margin: 0 0 0.75rem;
+      font-size: 1rem;
+    }
+
+    .deployment-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.75rem;
+      margin: 0;
+    }
+
+    .deployment-grid > div {
+      padding: 1rem;
+      border: 1px solid #3b506b;
+      border-radius: 0.75rem;
+      background: #142238;
+    }
+
+    .deployment-grid dt {
+      color: #d5dfeb;
+      font-size: 0.85rem;
+    }
+
+    .deployment-grid dd {
+      margin: 0.35rem 0 0;
+      color: #ffd1a8;
+      font-weight: 700;
+    }
+
+    .deployment-grid .detail {
+      color: #d5dfeb;
+      font-size: 0.8rem;
+      font-weight: 400;
+    }
+
+    @media (max-width: 600px) {
+      .deployment-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>MSIT 3404 DevOps Project</h1>
+    <p>An Nginx frontend and a Flask backend, packaged with Docker
+      and deployed on Minikube.</p>
+<img src="sunset.jpg" alt="Orange sunset over the ocean"
+         style="display: block; width: 100%; height: auto; margin-top: 1.5rem; border-radius: 0.75rem;">
+    <section class="deployment" aria-labelledby="deployment-title">
+      <h2 id="deployment-title">Deployment setup</h2>
+      <dl class="deployment-grid">
+        <div>
+          <dt>Nginx frontend</dt>
+          <dd>4 replicas</dd>
+        </div>
+        <div>
+          <dt>Flask backend</dt>
+          <dd>3 replicas</dd>
+          <dd class="detail">Serves a sunset JPG</dd>
+        </div>
+        <div>
+          <dt>Frontend access</dt>
+          <dd>NodePort 30002</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+</body>
+</html>
