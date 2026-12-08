@@ -29,7 +29,7 @@ docker run --rm -d --name msit3404-backend-demo \
   -p 127.0.0.1:5001:5000 msit3404-backend:local
 ```
 
-Open [the Nginx homepage](http://127.0.0.1:8080) and [the Flask page](http://127.0.0.1:5001). The Flask page should show **Hello from Flask!** with the sunset underneath. Make sure ports `8080` and `5001` are free before starting the containers.
+Open the [Nginx homepage](http://127.0.0.1:8081) to see the sunset and three deployment cards. Open the [Flask page](http://127.0.0.1:5001) to see the greeting and the JPG served by Flask. Both links work on the computer running the containers. Make sure ports `8081` and `5001` are free before starting them.
 
 ## Run it on Minikube
 
